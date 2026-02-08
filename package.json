@@ -1,0 +1,27 @@
+{
+  "name": "html-email-builder-cfw",
+  "version": "1.0.0",
+  "description": "HTMLメール作成・送信ツール on Cloudflare Workers",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "tsc"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "hono",
+    "email-builder",
+    "email"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "hono": "^4.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240919.0",
+    "typescript": "^5.3.3",
+    "wrangler": "^4.63.0"
+  }
+}

@@ -1,0 +1,22 @@
+# ローカル開発環境用の環境変数サンプル
+# このファイルを .dev.vars にコピーして使用してください
+
+# メール送信元アドレス（必須）
+SMTP_FROM=noreply@yourdomain.com
+
+# メール送信プロバイダー（オプション: resend, sendgrid, mailgun）
+# 設定しない場合は自動検出
+# EMAIL_PROVIDER=resend
+
+# === Resend（推奨）===
+# https://resend.com/ でアカウント作成してAPIキーを取得
+RESEND_API_KEY=re_xxxxxxxxxxxxx
+
+# === SendGrid ===
+# https://sendgrid.com/ でアカウント作成してAPIキーを取得
+# SENDGRID_API_KEY=SG.xxxxxxxxxxxxx
+
+# === Mailgun ===
+# https://mailgun.com/ でアカウント作成してAPIキーとドメインを取得
+# MAILGUN_API_KEY=xxxxxxxxxxxxx
+# MAILGUN_DOMAIN=yourdomain.com
